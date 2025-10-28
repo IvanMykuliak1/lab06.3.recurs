@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B7656A-EB37-4351-B75B-173F47BB1975}|PR06.3.recurs\\PR06.3.recurs.vcxproj|C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\PR06.3.recurs\\PR06.3.recurs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{77B7656A-EB37-4351-B75B-173F47BB1975}|PR06.3.recurs\\PR06.3.recurs.vcxproj|solutionrelative:PR06.3.recurs\\PR06.3.recurs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T09:09:40.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PR06.3.recurs.cpp",
+              "DocumentMoniker": "C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\PR06.3.recurs\\PR06.3.recurs.cpp",
+              "RelativeDocumentMoniker": "PR06.3.recurs\\PR06.3.recurs.cpp",
+              "ToolTip": "C:\\Users\\imyku\\Desktop\\Student\\PR06.3.recurs\\PR06.3.recurs\\PR06.3.recurs.cpp",
+              "RelativeToolTip": "PR06.3.recurs\\PR06.3.recurs.cpp",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-25T20:34:40.668Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
